@@ -8,6 +8,14 @@
 #include <esp32-hal-cpu.h>
 #include <math.h>
 
+//TODO 
+// 1. переход на RTC для глубого сна: просыпаться раз в минуту, отправлять измерения. Раз в 5 минут отсылать данные по WiFi (главное потребление)
+// 2. логирование на microSD
+// 3. калибровка алгоритма прогнозирования
+// 4. питание от батареи
+
+// picocom -b 115200 /dev/cu.usbserial-10
+
 constexpr int RAIN_PIN = 34;
 constexpr int SCREEN_WIDTH = 128;
 constexpr int SCREEN_HEIGHT = 64;
@@ -113,6 +121,7 @@ uint32_t warmupMinutesLeft(uint32_t now) {
   return (WARMUP_MS - elapsed + 59999UL) / 60000UL;
 }
 
+// TODO сделать числовой шкалой, больше для ui на сервере
 const char* rainRisk(float humidity, float trend) {
   if ((humidity >= HUMID_MEDIUM && trend <= PRESSURE_FALL_FAST) ||
       (humidity >= HUMID_HIGH && trend <= PRESSURE_FALL)) return "HIGH";
