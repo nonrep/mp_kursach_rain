@@ -1,6 +1,6 @@
-<mxfile host="app.diagrams.net">
+<mxfile host="Electron">
   <diagram id="weather-functional" name="Функциональная схема">
-    <mxGraphModel dx="2656" dy="1393" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1700" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+    <mxGraphModel dx="1804" dy="957" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1700" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -304,10 +304,11 @@
           <mxGeometry height="27" width="196" x="1529" y="991.5" as="geometry" />
         </mxCell>
         <mxCell id="e82" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;endArrow=classic;endFill=1;startArrow=none;startFill=1;endSize=6;startSize=6;">
-          <mxGeometry relative="1" as="geometry">
+          <mxGeometry relative="1" x="-0.0145" as="geometry">
             <Array as="points">
-              <mxPoint x="1260" y="715" />
-              <mxPoint x="1475" y="715" />
+              <mxPoint x="1260" y="780.68" />
+              <mxPoint x="1367.01" y="780.68" />
+              <mxPoint x="1480.06" y="780.68" />
             </Array>
             <mxPoint x="1260" y="600" as="sourcePoint" />
             <mxPoint x="1475" y="875" as="targetPoint" />
@@ -320,10 +321,10 @@
           <mxGeometry height="25" width="44" x="1478" y="845.5" as="geometry" />
         </mxCell>
         <mxCell id="e85" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;endArrow=classic;endFill=1;startArrow=none;startFill=1;endSize=6;startSize=6;">
-          <mxGeometry relative="1" as="geometry">
+          <mxGeometry relative="1" x="-0.0095" as="geometry">
             <Array as="points">
-              <mxPoint x="1575" y="725" />
-              <mxPoint x="1310" y="725" />
+              <mxPoint x="1575" y="764.74" />
+              <mxPoint x="1310" y="761.84" />
             </Array>
             <mxPoint x="1575" y="875" as="sourcePoint" />
             <mxPoint x="1310" y="600" as="targetPoint" />
@@ -338,8 +339,8 @@
         <mxCell id="e88" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;endArrow=classic;endFill=1;startArrow=none;startFill=1;endSize=6;startSize=6;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1360" y="735" />
-              <mxPoint x="1675" y="735" />
+              <mxPoint x="1360" y="753.14" />
+              <mxPoint x="1675" y="756.04" />
             </Array>
             <mxPoint x="1360" y="600" as="sourcePoint" />
             <mxPoint x="1675" y="875" as="targetPoint" />
